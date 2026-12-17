@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [kok3shidoll](https://github.com/kok3shidoll) project's [daibutsu](https://github.com/kok3shidoll/daibutsu). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # daibutsu
 7.0-9.1 untether only (for 32/64 bit iOS)  
 8.4.1 Jailbreak for 32 bits.
